@@ -1,3 +1,13 @@
+<!--
+title: "Architecture Specification"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: hybrid
+hybrid-primary: icf
+hybrid-secondary: cic
+-->
+
 # Architecture Specification
 
 Iron Command Forge (ICF) consolidates workspace operations into four decoupled subsystems:

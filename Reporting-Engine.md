@@ -1,3 +1,13 @@
+<!--
+title: "Reporting Engine"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: hybrid
+hybrid-primary: icf
+hybrid-secondary: cic
+-->
+
 # Reporting Engine
 
 The Iron Command Forge (ICF) reporting engine provides deterministic telemetry evaluation, snapshot persistence, trend analytics, and action tracking using embedded SQLite (`node:sqlite`).

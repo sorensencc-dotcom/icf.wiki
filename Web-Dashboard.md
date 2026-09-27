@@ -1,3 +1,13 @@
+<!--
+title: "Web Dashboard & Cast Iron Charlie Design System"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: hybrid
+hybrid-primary: icf
+hybrid-secondary: cic
+-->
+
 # Web Dashboard & Cast Iron Charlie Design System
 
 The Iron Command Forge (ICF) web dashboard (`dashboard/`) provides an interactive command center for developer telemetry, DAG execution runs, and weekly retrospectives.

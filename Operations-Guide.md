@@ -1,3 +1,13 @@
+<!--
+title: "Operations Guide"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: hybrid
+hybrid-primary: icf
+hybrid-secondary: cic
+-->
+
 # Operations Guide
 
 This guide details operating procedures for running, supervising, and verifying Iron Command Forge (ICF).

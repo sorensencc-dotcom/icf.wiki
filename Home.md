@@ -1,3 +1,13 @@
+<!--
+title: "Iron Command Forge Wiki"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: hybrid
+hybrid-primary: icf
+hybrid-secondary: cic
+-->
+
 # Iron Command Forge Wiki
 
 Iron Command Forge (ICF) is the centralized operations, reporting, telemetry aggregation, and dashboard platform for the developer workspace.
